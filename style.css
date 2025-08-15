@@ -1,0 +1,31 @@
+.vid{
+    
+ position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+
+}
+@media(min-aspect-ratio:16/9){
+    .vid{width: 100%;
+    height: auto;
+    }
+
+}
+.image1{
+    position: relative;
+    top: 2%;
+    width: 500px;
+    height: 400px;
+    
+}
+.image2{
+    position: relative;
+  
+    left: 0.8%;
+    width: 200px;
+    height: 400px;
+}
