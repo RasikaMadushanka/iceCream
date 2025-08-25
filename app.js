@@ -16,10 +16,10 @@ let cart = [];
 function loadProduct() {
   const productList = document.getElementById("productList");
   products.forEach((product, index) => {
-    const colDiv = document.createElement("div");
-    colDiv.className = "col-12 col-sm-6 col-md-4 mb-4";
+    const callDiv = document.createElement("div");
+    callDiv.className = "col-12 col-sm-6 col-md-4 mb-4";
 
-    colDiv.innerHTML = `
+    callDiv.innerHTML = `
       <div class="card h-100">
         <img src="${product.image}" class="card-img-top" alt="${product.name}">
         <div class="card-body text-center">
@@ -30,7 +30,7 @@ function loadProduct() {
         </div>
       </div>
     `;
-    productList.appendChild(colDiv);
+    productList.appendChild(callDiv);
   });
 }
 
