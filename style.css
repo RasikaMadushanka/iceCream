@@ -1,31 +1,86 @@
-.vid{
-    
- position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ccc;
+}
+
+
+.background {
+  width: 100%;
+  height: auto;
   object-fit: cover;
-  z-index: -1;
+}
+.myfont {
+  font-size: 60px;
+  text-align: center;
+}
 
-}
-@media(min-aspect-ratio:16/9){
-    .vid{width: 100%;
-    height: auto;
-    }
 
+img.img-fluid {
+  border-radius: 10px;
 }
-.image1{
-    position: relative;
-    top: 2%;
-    width: 500px;
-    height: 400px;
-    
+
+
+.logosi {
+  max-width: 150px;
+  height: auto;
 }
-.image2{
-    position: relative;
+
+
+footer {
+  color: #ccc;
+}
+footer .fw-bold {
+  color: #fff;
+  font-size: 20px;
+}
+footer p {
+  margin: 0 0 5px;
+}
+
+
+.cart {
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 400px;
+  margin: 30px auto;
+  background: #fff0f5;
+}
+.cart ul { list-style: none; padding-left: 0; }
+.cart li { padding: 5px 0; border-bottom: 1px solid #ccc; }
+.cart h3 { margin-top: 10px; color: #d6336c; }
+
+
+@media (max-width: 768px) {
+  .myfont { font-size: 40px; }
+}
+@media (max-width: 576px) {
+  .myfont { font-size: 28px; }
+}
+.title{
+  font-size: 20px;
+  font-weight: bold;
+}
+.flexwi{
+  display: flex;
+ justify-content: center;
+ align-items: flex-start;
+  gap: 15px;
   
-    left: 0.8%;
-    width: 200px;
-    height: 400px;
+}
+.linktext{
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 30px;
+  text-align: center;
+  color: #333;
+}
+.linktext:hover{
+  color: #d6336c;
+}
+.myborder{
+  border: 2px solid color(srgb rgb(0, 0, 0) rgb(0, 0, 0) rgb(2, 2, 2));
+  border-radius: 4px;
+  background-color: #fff0f5;
 }

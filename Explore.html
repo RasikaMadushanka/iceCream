@@ -1,0 +1,108 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <!-- -------------------------Header--------------------- -->
+    
+    
+        <!-- <div class="col-12 col-sm-6 col-md-4">  -->
+            <div class="container"> 
+
+        <header class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top gap-lg-4">
+             
+
+            <a class="navbar-brand fw-bold text-primary fs-3" href="index.html">
+                Home
+            </a>
+            <a class="navbar-brand" href="Explore.html">Explore</a>
+            <a class="navbar-brand" href="about.html">About Us</a>
+            <a class="navbar-brand" href="recipe.html">Recipie</a>
+            <div class="d-flex">
+                <div class="input-group search-container">
+                    <input type="text" class="form-control" placeholder="" id="txtsearch">
+                    <button class="btn btn-primary" type="button" id="searchBtn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="dropdown">
+        <button class="btn btn-outline-primary dropdown-toggle" type="button" id="cartDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+          🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end p-2" aria-labelledby="cartDropdown" style="min-width: 250px;">
+          <div id="cartDropdownItems"></div>
+          <div class="dropdown-divider"></div>
+          <strong>Total: Rs <span id="cartTotal">0</span></strong>
+        </ul>
+      </div>
+
+        </header>
+        </div>
+    </div>
+    <!-- ------------main-------------------------- -->
+     <section>
+        <div  class="container my-4">
+            <div class="row " id="productList"></div>
+
+   
+  </div>
+    </section>
+      <footer class="bg-dark text-light py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Contact us -->
+        <div class="col-12 col-md-3">
+          <img src="asset/images/logo.jpg" class="img-fluid mb-3 logosi" alt="Logo">
+          <p class="fw-bold">Reach Us</p>
+          <p>Rich Look International (PVT) Ltd <br>
+            312, Galle Road, Kalutara South <br>
+            Kalutara</p>
+          <p>📞 0703157575</p>
+          <p>✉️ hello@richlook.lk</p>
+        </div>
+
+        <!-- Products  -->
+        <div class="col-6 col-md-3">
+          <p class="fw-bold">Products</p>
+          <p>Latest Products</p>
+          <p>Men's Collection</p>
+          <p>Women's Collection</p>
+        </div>
+
+        <!-- About Us -->
+        <div class="col-6 col-md-3">
+          <p class="fw-bold">About Us</p>
+          <p>About us</p>
+          <p>Contact us</p>
+          <p>Privacy policy</p>
+        </div>
+
+        <!-- Fine Print + Socials -->
+        <div class="col-12 col-md-3">
+          <p class="fw-bold">Fine Print</p>
+          <p>Promotion</p>
+          <div class="d-flex gap-3 mt-3">
+            <img src="https://img.icons8.com/?size=100&id=kQzCK4emnaD2&format=png&color=ffffff" width="30">
+            <img src="https://img.icons8.com/?size=100&id=BrU2BBoRXiWq&format=png&color=ffffff" width="30">
+            <img src="https://img.icons8.com/?size=100&id=16713&format=png&color=ffffff" width="30">
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+    
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+   </body>
+   </html>
+   
+
