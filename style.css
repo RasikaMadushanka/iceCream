@@ -57,3 +57,12 @@ footer p {
 @media (max-width: 576px) {
   .myfont { font-size: 28px; }
 }
+.title{
+  font-size: 20px;
+  font-weight: bold;
+}
+.flexwi{
+  display: flex;
+  justify-items: center;
+  gap: 15px;
+}
